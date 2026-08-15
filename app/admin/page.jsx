@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useMemo, useRef } from 'react';
-import { db } from '../../lib/firebase';
+import { db } from '@/lib/firebase';
 import {
   collection,
   addDoc,
@@ -14,7 +14,7 @@ import {
   orderBy,
   onSnapshot
 } from 'firebase/firestore';
-import { DishesData } from '../../lib/dishesData';
+import { DishesData } from '@/lib/dishesData';
 
 // النصوص المترجمة للغات الثلاث
 const translations = {
