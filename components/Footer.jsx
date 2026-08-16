@@ -23,7 +23,7 @@ const content = {
       delivery: '⚡ خدمة التوصيل السريع متوفرة طوال أوقات العمل',
     },
     contactTitle: 'تواصل معنا',
-    address: 'شارع المطاعم، الشارع الرئيسي',
+    address: 'معيذر، الشارع التجاري مقابل بالمز مول، الدوحة، قطر',
     whatsapp: 'واتساب الطلبات السريعة',
     rights: 'جميع الحقوق محفوظة.',
     socials: { instagram: 'انستغرام', facebook: 'فيسبوك', tiktok: 'تيك توك' }
@@ -47,7 +47,7 @@ const content = {
       delivery: '⚡ የቤት ውስጥ የማድረስ አገልግሎት በስራ ሰዓት ሁሉ አለ',
     },
     contactTitle: 'ያግኙን',
-    address: 'ሬስቶራንት ጎዳና፣ ዋና መንገድ',
+    address: 'መይዘር፣ የንግድ መንገድ፣ ከፓልምስ ሞል ፊት ለፊት',
     whatsapp: 'ፈጣን የዋትስአፕ ትዕዛዝ',
     rights: 'መብቱ በህግ የተጠበቀ ነው።',
     socials: { instagram: 'ኢንስታግራም', facebook: 'ፌስቡክ', tiktok: 'ቲክቶክ' }
@@ -71,7 +71,7 @@ const content = {
       delivery: '⚡ Fast delivery service available during working hours',
     },
     contactTitle: 'Contact Us',
-    address: 'Restaurant Street, Main Road',
+    address: 'Maizher, Commercial Street, Opposite Palmz Mall, Doha, Qatar',
     whatsapp: 'Quick WhatsApp Orders',
     rights: 'All rights reserved.',
     socials: { instagram: 'Instagram', facebook: 'Facebook', tiktok: 'TikTok' }
